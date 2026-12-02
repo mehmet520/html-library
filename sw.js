@@ -1,7 +1,7 @@
 /* sw.js — cevrimdisi calisma: uygulama dosyalari onbellekten gelir, arka planda yenilenir (Kelime Karti'ndaki gibi).
    Acilan HTML dosyalari burada degil, IndexedDB'de durur. Uygulama degisince ONBELLEK surumunu artir. */
 // Onbellegin adi; app.js ya da index.html degisince surum artirilir, yeni sw.js eski onbellegi siler.
-const ONBELLEK = 'html-library-v2.0.1'
+const ONBELLEK = 'html-library-v2.0.2'
 // Cevrimdisi da acilmasi gereken uygulama dosyalari (okuma dosyalari degil)
 const DOSYALAR = ['./', 'index.html', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png']
 
